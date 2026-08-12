@@ -1,0 +1,46 @@
+ 
+ 
+body {
+    background: #003152;
+
+    min-height: 100vh;
+
+    
+}
+
+h2{
+    color: #e19c63;
+}
+ .heck, .lead{
+    color: #e19c63;
+ }
+
+ .background,  .card{
+    background-color: #0b3d5c;
+ }
+
+ 
+
+.table.custom-table th,
+.table.custom-table td {
+    color:  #e19c63 ;
+    background-color: #0b3d5c ;
+   
+}
+.button{
+    width: 60px;
+    padding: auto;
+    border: none;
+}
+  
+@media (max-width: 768px) {
+    .table.custom-table {
+        font-size: 0.8rem;
+    }
+
+    .table.custom-table th,
+    .table.custom-table td {
+        padding: 0.4rem;
+    }
+}
+
